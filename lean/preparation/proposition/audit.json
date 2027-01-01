@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The last even factor is at twice the outer index plus two because the finite even product has outer index plus one factors.",
+      "clause": "ordinary-expansion-branch-tower",
+      "conclusion": "The ordinary signed coefficients equal the third displayed single sum.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "The defining double sum is locally finite. Geometric expansion and the cited product rearrangements use units with constant term one.",
+      "hypotheses": "The fixed sign choices and any stated positive branch or tower condition apply to the coefficientwise formal integer series.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "Every degree of the ordinary series with the first side branch and tower negative.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The stated coefficient comparison keeps the source's full degree range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "957c95a6dc4e2af0ced951ccb1343a388b8062affb3f1d3f5c57ef0cf898d304",
+  "repository": "lean4human/L4H-20270101-111616-6A03-TripodOrdinaryExpansionMinusPlusMinus",
+  "reviewer_operation": "site-review-R40hCcbF8p9tJPVD1NQfQ2mvHbcn6z3M5ZFP8VgDu6Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns every degree of the ordinary series with the first side branch and tower negative. The ordinary signed coefficients equal the third displayed single sum. The last even factor is at twice the outer index plus two because the finite even product has outer index plus one factors. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "8acf9fb9ce29ab5c850df584cef3b8bfda246331360301c8426b63e226a880b1",
+  "target_id": "proposition"
+}

@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "20264743d41b0946dc8ac9d5df1e258b46b5c29e248a4de16cc1c4fffba1a7d1",
-      "source": {
-        "revision": "65fcf86dfddac02ff8a8f672ec3f57ede9d89332",
-        "path": "README.md",
-        "sha256": "8acf9fb9ce29ab5c850df584cef3b8bfda246331360301c8426b63e226a880b1",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Section 3, page 8, Theorem 3.1, equation (3.4)",
-        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
-      },
       "reading": {
         "en": {
           "statement": "$F_{-1,1,-1}(q)=\\sum_{m\\ge0}q^m/((q^2;q^2)_{m+1}(q^{m+2};q)_\\infty)$ as an identity of formal series.",
@@ -36,7 +23,44 @@
           "title": "普通分支与塔均为负号时的单和公式",
           "value": "形式核验作者给出的带符号级数恒等式或系数断言。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The finite even product has one more factor than the summation index. Its last degree is twice that number of factors.",
+        "correspondence": {
+          "conclusion": "$F_{-1,1,-1}(q)=\\sum_{m\\ge0}q^m/((q^2;q^2)_{m+1}(q^{m+2};q)_\\infty)$ as an identity of formal series.",
+          "correspondence": "The finite even product has one more factor than the summation index. Its last degree is twice that number of factors.",
+          "definitions": "Use formal series over the integers, with $(u;q)_r=\\prod_{j=0}^{r-1}(1-uq^j)$ and the coefficientwise infinite version. All signs are in $\\{1,-1\\}$. The ordinary family is $F_{a,b,c}=\\sum_{m,n\\ge0}q^{m+n}/((aq;q)_m(bq;q)_n(cq^{m+n+1};q)_\\infty)$. The even and mixed families are obtained by replacing the denominator in this expression by $(aq^2;q^2)_m(bq^2;q^2)_n(cq^{2m+2n+1};q^2)_\\infty$ and the numerator by $q^{2m+2n}$ and $q^{m+2n}$, respectively.",
+          "hypotheses": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+          "reviewer": "site-review-R40hCcbF8p9tJPVD1NQfQ2mvHbcn6z3M5ZFP8VgDu6Q",
+          "scope": "All quantifiers in the source passage are preserved, including lower bounds on degrees and parity restrictions.",
+          "source_statement": "$F_{-1,1,-1}(q)=\\sum_{m\\ge0}q^m/((q^2;q^2)_{m+1}(q^{m+2};q)_\\infty)$ as an identity of formal series."
+        },
+        "dependencies": "The target imports Mathlib's integer formal power series. All infinite source expressions are read at each coefficient degree by a finite sum and product.",
+        "domains": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+        "evidence": {
+          "audit_sha256": "66b93c2c46ce2ba1d0fcc20fd0f10d9585f5183e6e7f3890771184b825386983",
+          "owner_pull_request": 1,
+          "proposal_sha256": "957c95a6dc4e2af0ced951ccb1343a388b8062affb3f1d3f5c57ef0cf898d304"
+        },
+        "nonvacuity": "The constant coefficient of each of the three signed families is one. The stated finite computations reproduce the first eight coefficients.",
+        "preparer": "site-publication-65fcf86dfddac02ff8a8f672ec3f57ede9d89332",
+        "reviewer": "site-review-R40hCcbF8p9tJPVD1NQfQ2mvHbcn6z3M5ZFP8VgDu6Q",
+        "source_sha256": "8acf9fb9ce29ab5c850df584cef3b8bfda246331360301c8426b63e226a880b1",
+        "target_digest": "20264743d41b0946dc8ac9d5df1e258b46b5c29e248a4de16cc1c4fffba1a7d1"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 8, Theorem 3.1, equation (3.4)",
+        "path": "README.md",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui.",
+        "revision": "65fcf86dfddac02ff8a8f672ec3f57ede9d89332",
+        "sha256": "8acf9fb9ce29ab5c850df584cef3b8bfda246331360301c8426b63e226a880b1"
+      },
+      "state": "ready",
+      "target_digest": "20264743d41b0946dc8ac9d5df1e258b46b5c29e248a4de16cc1c4fffba1a7d1"
     }
   }
 }
